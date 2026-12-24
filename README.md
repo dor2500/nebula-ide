@@ -103,3 +103,7 @@ and point `$makensis` in `build.ps1` at its `makensis.exe`.
 Nebula's own code is MIT. VSCodium, Open Remote - SSH, Material Icon Theme and the bundled themes are
 MIT-licensed. The Claude Agent SDK is distributed under Anthropic's terms. Nebula is not affiliated with
 Google or Antigravity.
+
+## תנאי שימוש ופרטיות | Terms and Privacy
+
+[תנאי שימוש | Terms of Use](TERMS.md) · [מדיניות פרטיות | Privacy Policy](PRIVACY.md)
